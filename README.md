@@ -1,4 +1,4 @@
-# Hi, I'm YourName 👋
+# Hi, I'm BurningUFO 👋
 
 Computer Science student with a minor in AI.  
 Interested in networking, systems, robotics, and practical machine learning.
