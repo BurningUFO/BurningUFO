@@ -16,9 +16,7 @@ Interested in networking, systems, robotics, and practical machine learning.
 - Interests: Networking, Backend, Robotics, Vision-Language-Action
 
 ## Featured Projects
-- **Project A** — one-line description
-- **Project B** — one-line description
-- **Project C** — one-line description
+- EMPYT, LOL
 
 ## Current Focus
 - Sliding window protocol implementation
@@ -26,5 +24,5 @@ Interested in networking, systems, robotics, and practical machine learning.
 - Building cleaner project documentation
 
 ## Contact
-- Blog / Portfolio: your-link
-- Email: your-email
+- Blog / Portfolio:  
+- Email: 
