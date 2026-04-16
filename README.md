@@ -1,4 +1,4 @@
-# Hi, I'm BurningUFO 👋
+# Hi, I'm YLJCAT 👋
 
 Computer Science student with a minor in AI.  
 Interested in networking, systems, robotics, and practical machine learning.
